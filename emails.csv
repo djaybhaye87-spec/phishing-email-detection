@@ -1,0 +1,11 @@
+text,label
+"Verify your bank account immediately",phishing
+"Meeting at 5 PM today",safe
+"Click here to reset your password",phishing
+"Lunch tomorrow?",safe
+"Urgent! Your account is suspended",phishing
+"Project submission confirmed",safe
+"Update your login credentials now",phishing
+"Happy birthday! Have a great day",safe
+"Your package delivery is pending",phishing
+"Team meeting scheduled for Monday",safe
